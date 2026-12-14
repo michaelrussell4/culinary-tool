@@ -2,11 +2,6 @@ import { describe, expect, it } from 'vitest';
 import { calculateSourdough, convertIngredientAmount, estimateSmokerCook } from '../src/kitchen/calcLogic';
 import { aggregateIngredients, formatGroceryPlainText } from '../src/kitchen/groceryLogic';
 import type { Meal } from '../src/types';
-import { cleanText, computeTextStats } from '../src/utilities/cleanerLogic';
-import { computeSideBySideDiff } from '../src/utilities/diffEngine';
-import { calculateCompoundInterest, calculateLoanComparison } from '../src/utilities/financeLogic';
-import { applyReplaceRules, runRegexTest } from '../src/utilities/regexLogic';
-import { generatePassphrase, getWordlistSize } from '../src/utilities/wordlist';
 
 describe('Grocery Aggregator', () => {
   const sampleMeals: Meal[] = [
@@ -93,76 +88,3 @@ describe('Culinary Calculators', () => {
   });
 });
 
-describe('Local Utilities Logic', () => {
-  it('computes side-by-side line and inline word diff', () => {
-    const diff = computeSideBySideDiff('hello world\nline two', 'hello vitest\nline two\nline three');
-    expect(diff.unchangedCount).toBe(1);
-    expect(diff.rows[0].type).toBe('modify');
-    expect(diff.rows[0].rightSegments?.some((s) => s.type === 'add' && s.text === 'vitest')).toBe(true);
-    expect(diff.rows[2].type).toBe('add');
-  });
-
-  it('runs regex tests and sequential batch replacements', () => {
-    const testRes = runRegexTest('item-(\\d+)', 'g', 'item-12 and item-34');
-    expect(testRes.error).toBeNull();
-    expect(testRes.matches).toHaveLength(2);
-    expect(testRes.matches[0].groups[0]).toBe('12');
-
-    const batch = applyReplaceRules('foo=1\nbar=2', [
-      { id: '1', enabled: true, find: '(\\w+)=(\\d+)', replace: '$1:$2', useRegex: true, flags: 'g' },
-      { id: '2', enabled: true, find: 'foo', replace: 'alpha', useRegex: false, flags: 'g' }
-    ]);
-    expect(batch.errors).toHaveLength(0);
-    expect(batch.output).toBe('alpha:1\nbar:2');
-  });
-
-  it('cleans smart quotes, dashes, line breaks, and computes stats', () => {
-    const cleaned = cleanText('“Hello”—world…\nnext   line', {
-      stripSmartQuotes: true,
-      normalizeDashesAndEllipsis: true,
-      normalizeWhitespace: true,
-      lineBreakMode: 'unwrap-paragraphs',
-      stripHtmlTags: false,
-      trimLines: true
-    });
-    expect(cleaned).toBe('"Hello"--world... next line');
-    const stats = computeTextStats(cleaned);
-    expect(stats.words).toBe(3);
-    expect(stats.paragraphs).toBe(1);
-  });
-
-  it('calculates loan extra-payment savings and compound interest', () => {
-    const loan = calculateLoanComparison({
-      principal: 200000,
-      annualRatePct: 6,
-      termYears: 30,
-      extraMonthly: 250
-    });
-    expect(loan.monthlyBasePayment).toBeCloseTo(1199.1, 1);
-    expect(loan.monthsSaved).toBeGreaterThan(90);
-    expect(loan.interestSaved).toBeGreaterThan(50000);
-
-    const comp = calculateCompoundInterest({
-      initialPrincipal: 10000,
-      monthlyContribution: 500,
-      annualReturnPct: 7,
-      years: 10,
-      compoundingPerYear: 12
-    });
-    expect(comp.yearlyRows).toHaveLength(10);
-    expect(comp.endingBalance).toBeGreaterThan(comp.totalContributions);
-  });
-
-  it('generates Diceware passphrases from 1024-word list with entropy', () => {
-    expect(getWordlistSize()).toBe(1024);
-    const res = generatePassphrase({
-      wordCount: 6,
-      separator: '-',
-      capitalize: true,
-      includeNumber: false
-    });
-    const parts = res.passphrase.split('-');
-    expect(parts).toHaveLength(6);
-    expect(res.entropyBits).toBe(60);
-  });
-});

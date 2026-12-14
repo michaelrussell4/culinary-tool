@@ -1,34 +1,15 @@
 import './styles/main.css';
 import { renderKitchenSection } from './kitchen';
 import { store } from './state/store';
-import type { KitchenSubTab, MainSection, UtilitySubTab } from './types';
-import { renderUtilitiesSection } from './utilities';
+import type { KitchenSubTab } from './types';
 
-interface RouteState {
-  section: MainSection;
-  kitchenTab: KitchenSubTab;
-  utilityTab: UtilitySubTab;
-}
+const VALID_TABS: KitchenSubTab[] = ['planner', 'world', 'calculators'];
 
-const VALID_KITCHEN_TABS: KitchenSubTab[] = ['planner', 'world', 'calculators'];
-const VALID_UTILITY_TABS: UtilitySubTab[] = ['diff', 'regex', 'cleaner', 'finance', 'qr'];
-
-function parseHash(): RouteState {
-  const raw = window.location.hash.replace(/^#/, '');
-  const [sec, sub] = raw.split('/');
-  if (sec === 'utilities') {
-    const utilityTab = VALID_UTILITY_TABS.includes(sub as UtilitySubTab) ? (sub as UtilitySubTab) : 'diff';
-    return { section: 'utilities', kitchenTab: 'planner', utilityTab };
-  }
-  const kitchenTab = VALID_KITCHEN_TABS.includes(sub as KitchenSubTab) ? (sub as KitchenSubTab) : 'planner';
-  return { section: 'kitchen', kitchenTab, utilityTab: 'diff' };
-}
-
-function setHash(section: MainSection, sub: string): void {
-  const target = `#${section}/${sub}`;
-  if (window.location.hash !== target) {
-    window.location.hash = target;
-  }
+function parseHash(): KitchenSubTab {
+  // Accepts "#planner" as well as legacy "#kitchen/planner" links.
+  const parts = window.location.hash.replace(/^#/, '').split('/');
+  const last = parts[parts.length - 1] as KitchenSubTab;
+  return VALID_TABS.includes(last) ? last : 'planner';
 }
 
 async function bootstrap(): Promise<void> {
@@ -41,18 +22,11 @@ async function bootstrap(): Promise<void> {
         <div class="brand">
           <span class="brand-badge">HB</span>
           <span>Hearth &amp; Bench</span>
+          <span class="muted small" style="font-weight:500;">Kitchen planner &amp; culinary tools</span>
         </div>
-
-        <nav class="main-nav" aria-label="Main sections">
-          <button type="button" class="main-nav-btn" data-section="kitchen">Kitchen &amp; Meal Planner</button>
-          <button type="button" class="main-nav-btn" data-section="utilities">Local Utilities</button>
-        </nav>
-
         <div class="topbar-actions">
           <span class="offline-pill" id="offline-status">Offline Ready</span>
-          <button type="button" class="btn btn-sm" id="btn-theme-toggle" aria-label="Toggle light or dark theme">
-            Theme
-          </button>
+          <button type="button" class="btn btn-sm" id="btn-theme-toggle" aria-label="Toggle light or dark theme">Theme</button>
         </div>
       </div>
     </header>
@@ -69,7 +43,6 @@ async function bootstrap(): Promise<void> {
   const updateThemeBtn = () => {
     themeBtn.textContent = store.getTheme() === 'dark' ? '☀ Light' : '☾ Dark';
   };
-
   const updateOnlineStatus = () => {
     offlinePill.textContent = navigator.onLine ? 'Local / Zero-Backend' : 'Offline Mode';
   };
@@ -79,57 +52,21 @@ async function bootstrap(): Promise<void> {
 
   await store.init();
   updateThemeBtn();
-
   themeBtn.addEventListener('click', () => {
     store.toggleTheme();
     updateThemeBtn();
   });
 
-  let activeKitchenTab: KitchenSubTab = 'planner';
-  let activeUtilityTab: UtilitySubTab = 'diff';
   let cleanupCurrent: (() => void) | null = null;
 
   const renderRoute = () => {
-    const route = parseHash();
-    if (route.section === 'kitchen') {
-      activeKitchenTab = route.kitchenTab;
-    } else {
-      activeUtilityTab = route.utilityTab;
-    }
-
-    document.querySelectorAll<HTMLButtonElement>('.main-nav-btn').forEach((btn) => {
-      btn.classList.toggle('active', btn.dataset.section === route.section);
+    cleanupCurrent?.();
+    cleanupCurrent = renderKitchenSection(subnavEl, contentEl, parseHash(), (tab) => {
+      window.location.hash = `#${tab}`;
     });
-
-    if (cleanupCurrent) {
-      cleanupCurrent();
-      cleanupCurrent = null;
-    }
-
-    if (route.section === 'kitchen') {
-      cleanupCurrent = renderKitchenSection(subnavEl, contentEl, activeKitchenTab, (tab) => {
-        activeKitchenTab = tab;
-        setHash('kitchen', tab);
-      });
-    } else {
-      renderUtilitiesSection(subnavEl, contentEl, activeUtilityTab, (tab) => {
-        activeUtilityTab = tab;
-        setHash('utilities', tab);
-      });
-    }
   };
 
-  document.querySelectorAll<HTMLButtonElement>('.main-nav-btn').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const sec = btn.dataset.section as MainSection;
-      setHash(sec, sec === 'kitchen' ? activeKitchenTab : activeUtilityTab);
-    });
-  });
-
   window.addEventListener('hashchange', renderRoute);
-  if (!window.location.hash) {
-    setHash('kitchen', 'planner');
-  }
   renderRoute();
 
   if ('serviceWorker' in navigator) {

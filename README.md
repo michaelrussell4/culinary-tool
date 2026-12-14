@@ -1,45 +1,39 @@
-# Hearth & Bench — Kitchen Planner & Local Utilities
+# Hearth & Bench — Kitchen Planner & Culinary Tools
 
-A static, zero-backend, ad-free, offline-capable web application built with HTML, CSS, and TypeScript (bundled with Vite) for GitHub Pages.
+A static, zero-backend, ad-free, offline-capable kitchen web app built with HTML, CSS, and TypeScript (bundled with Vite) for GitHub Pages. No trackers, no external API calls.
 
 ## Features
 
-### 1. Kitchen & Meal Planner
 - **Meal-to-Grocery Aggregator**
-  - Loads staple family meals from [`public/data/meals.json`](public/data/meals.json) (`Smoker`, `Instant Pot`, `Oven`, `Stovetop`).
-  - Supports browser `localStorage` overrides plus JSON Import/Export to add or customize meals anytime.
-  - Check off weekly meals, adjust batch multipliers (`0.25x` increments), automatically convert & sum compatible units, group by store aisle (`Produce`, `Meat`, `Dairy`, `Pantry`, `Spices`), cross off pantry staples already on hand, copy as plain text, or print a clean two-column `@media print` shopping list.
-- **Interactive World Recipe Explorer**
-  - Clickable inline SVG world map exploring regional entrees and sides from [`public/data/world-recipes.json`](public/data/world-recipes.json).
-  - 1-click **Add to Weekly Meal Plan** pipes ingredients straight into the Grocery Aggregator.
+  - Staple family meals load from [`public/data/meals.json`](public/data/meals.json) (`Smoker`, `Instant Pot`, `Oven`, `Stovetop`).
+  - `localStorage` overrides plus JSON Import/Export to add or edit meals on the fly.
+  - Check off weekly dinners, set batch multipliers (e.g. 1.5x), auto-sum and deduplicate ingredients (with unit conversion), group by aisle (`Produce`, `Meat`, `Dairy`, `Pantry`, `Spices`), cross off pantry staples on hand, then Print (two-column `@media print`) or Copy as Plain Text.
+- **World Recipe Explorer**
+  - Interactive inline SVG world map (real Natural Earth geography) grouped into 8 culinary regions, backed by [`public/data/world-recipes.json`](public/data/world-recipes.json).
+  - Each recipe card has ingredients, brief steps, and a 1-click **Add to Weekly Meal Plan** that feeds the Grocery Aggregator.
 - **Culinary Calculators & Reference**
-  - **Sourdough Calculator:** Baker's percentages, effective hydration, starter inoculation, and reverse-scheduled fermentation timeline from target bake time.
-  - **Smoker / Roast Estimator:** Cook time range, wrap temp, target internal temp, and rest window by cut (`brisket`, `pork-butt`, `ribs`, `poultry`), weight, and pit temp.
-  - **Density-Aware Recipe Scaler:** Scale recipes and convert volume (`cup`, `tbsp`, `tsp`, `ml`) to weight (`g`, `oz`).
-  - **Common Substitutions Reference:** Searchable quick-reference table for dairy, eggs, leaveners, acids, herbs, fats, and sweeteners.
+  - Sourdough calculator (baker's percentages, hydration, inoculation, reverse-scheduled timeline).
+  - Smoker / roast estimator (cook time, wrap temp, rest window by cut, weight, pit temp).
+  - Density-aware recipe scaler (volume ⇄ grams/oz).
+  - Searchable substitutions reference.
 
-### 2. Local Utilities (100% Client-Side)
-- **Side-by-Side Diff Checker:** Line-level and inline word-level diff highlighting with whitespace/case options.
-- **Regex Tester & Sequential Batch Find/Replace:** Live regex match highlighting, capture group table, and ordered multi-rule find/replace pipeline.
-- **Text Cleaner:** Strip smart quotes, normalize dashes/ellipses/whitespace, unwrap PDF line breaks, and compute word/character/reading-time counts.
-- **Compound Interest & Loan Payoff Calculator:** Extra-payment loan amortization comparison (interest/time saved + SVG balance curve + CSV export) and compound investment projections.
-- **Local QR Code & Passphrase Generator:** Downloadable SVG/PNG QR codes and `crypto.getRandomValues` Diceware-style passphrases with entropy reporting.
-
-## Local Development
+## Development
 
 ```bash
 npm install
-npm run dev
+npm run dev        # local dev server
+npm test           # unit tests
+npm run build      # type-check + production build into dist/
 ```
 
-## Testing & Production Build
+### Regenerating the world map
+
+Map shapes are pre-projected into [`src/kitchen/worldMapData.ts`](src/kitchen/worldMapData.ts) by a dev-time script (the shipped app has no map library). To tweak region membership or label positions, edit [`scripts/build-map.mjs`](scripts/build-map.mjs) and run:
 
 ```bash
-npm test
-npm run build
-npm run preview
+npm run build:map
 ```
 
-## GitHub Pages Deployment
+## GitHub Pages
 
-The included workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) automatically builds `dist/` and deploys to GitHub Pages on pushes to `main` (or via manual `workflow_dispatch`). In your GitHub repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
+[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds and deploys `dist/` on every push to `main`. In repo settings set **Pages → Source** to **GitHub Actions**.

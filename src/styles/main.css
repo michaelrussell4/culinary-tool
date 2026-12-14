@@ -18,10 +18,6 @@
   --danger-soft: #fee2e2;
   --success: #15803d;
   --success-soft: #dcfce7;
-  --diff-add-bg: #dcfce7;
-  --diff-add-inline: #86efac;
-  --diff-del-bg: #fee2e2;
-  --diff-del-inline: #fca5a5;
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
   --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.08);
   --radius: 10px;
@@ -50,10 +46,6 @@
   --danger-soft: rgba(248, 113, 113, 0.15);
   --success: #4ade80;
   --success-soft: rgba(74, 222, 128, 0.15);
-  --diff-add-bg: rgba(34, 197, 94, 0.14);
-  --diff-add-inline: rgba(34, 197, 94, 0.35);
-  --diff-del-bg: rgba(239, 68, 68, 0.14);
-  --diff-del-inline: rgba(239, 68, 68, 0.35);
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
   --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
 }
@@ -643,49 +635,48 @@ button {
 }
 
 .map-ocean {
-  fill: var(--surface-alt);
+  fill: var(--surface);
+  stroke: var(--border);
+  stroke-width: 1;
 }
 
-.map-graticule {
-  stroke: var(--border);
-  stroke-width: 0.7;
-  stroke-dasharray: 4 4;
-  fill: none;
+.map-land {
+  fill: var(--surface-hover);
+  stroke: var(--bg);
+  stroke-width: 0.5;
+  stroke-linejoin: round;
 }
 
 .map-region {
   cursor: pointer;
-  transition: opacity 0.15s, transform 0.15s;
+  outline: none;
 }
 
-.map-region path,
-.map-region polygon {
-  fill: var(--border-strong);
-  stroke: var(--surface);
-  stroke-width: 1.6;
-  transition: fill 0.15s, stroke 0.15s;
+.map-region path {
+  fill: hsl(var(--h) 42% 74%);
+  stroke: var(--bg);
+  stroke-width: 0.6;
+  stroke-linejoin: round;
+  transition: fill 0.15s;
 }
 
 .map-region:hover path,
-.map-region:hover polygon {
-  fill: var(--secondary);
+.map-region:focus-visible path {
+  fill: hsl(var(--h) 55% 62%);
 }
 
-.map-region.active path,
-.map-region.active polygon {
-  fill: var(--accent);
-  stroke: var(--text);
-  stroke-width: 2;
+.map-region.active path {
+  fill: hsl(var(--h) 65% 48%);
 }
 
 .map-label {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   fill: var(--text);
   pointer-events: none;
   paint-order: stroke;
-  stroke: var(--surface);
-  stroke-width: 3px;
+  stroke: var(--bg);
+  stroke-width: 3.5px;
   stroke-linejoin: round;
 }
 
@@ -772,95 +763,7 @@ table.data-table th {
   letter-spacing: 0.03em;
 }
 
-/* Diff Table */
-.diff-inputs {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.85rem;
-  margin-bottom: 0.9rem;
-}
-
-@media (max-width: 760px) {
-  .diff-inputs {
-    grid-template-columns: 1fr;
-  }
-}
-
-.diff-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
-  line-height: 1.45;
-}
-
-.diff-table td {
-  padding: 0.16rem 0.5rem;
-  border-bottom: 1px solid var(--border);
-  vertical-align: top;
-  white-space: pre-wrap;
-  word-break: break-word;
-}
-
-.diff-ln {
-  width: 44px;
-  text-align: right;
-  color: var(--text-faint);
-  user-select: none;
-  background: var(--surface-alt);
-  border-right: 1px solid var(--border);
-}
-
-.diff-code {
-  width: calc(50% - 44px);
-}
-
-.diff-cell-add {
-  background: var(--diff-add-bg);
-}
-
-.diff-cell-del {
-  background: var(--diff-del-bg);
-}
-
-.diff-cell-empty {
-  background: var(--surface-alt);
-}
-
-.diff-inline-add {
-  background: var(--diff-add-inline);
-  border-radius: 2px;
-}
-
-.diff-inline-del {
-  background: var(--diff-del-inline);
-  border-radius: 2px;
-}
-
-/* Regex Highlighter */
-.highlight-preview {
-  font-family: var(--font-mono);
-  font-size: 0.86rem;
-  line-height: 1.55;
-  padding: 0.75rem;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  background: var(--surface-alt);
-  white-space: pre-wrap;
-  word-break: break-word;
-  max-height: 260px;
-  overflow-y: auto;
-}
-
-.rx-mark {
-  background: var(--accent-soft);
-  color: var(--accent-text);
-  border-bottom: 2px solid var(--accent);
-  border-radius: 2px;
-  padding: 0 1px;
-}
-
-/* QR & Passphrase */
+/* Two-column layout */
 .two-col {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -871,28 +774,6 @@ table.data-table th {
   .two-col {
     grid-template-columns: 1fr;
   }
-}
-
-.qr-preview-box {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1.25rem;
-  background: var(--surface-alt);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  min-height: 220px;
-}
-
-.passphrase-box {
-  font-family: var(--font-mono);
-  font-size: 1.05rem;
-  font-weight: 700;
-  padding: 0.85rem 1rem;
-  background: var(--surface-alt);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  word-break: break-word;
 }
 
 /* Toast */
@@ -982,3 +863,9 @@ table.data-table th {
     display: none !important;
   }
 }
+
+[data-theme="dark"] .map-region path { fill: hsl(var(--h) 30% 30%); }
+[data-theme="dark"] .map-region:hover path,
+[data-theme="dark"] .map-region:focus-visible path { fill: hsl(var(--h) 40% 42%); }
+[data-theme="dark"] .map-region.active path { fill: hsl(var(--h) 55% 45%); }
+

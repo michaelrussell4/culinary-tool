@@ -48,9 +48,7 @@ export interface AggregatedIngredient {
 
 export type ThemeMode = 'light' | 'dark';
 
-export type MainSection = 'kitchen' | 'utilities';
 export type KitchenSubTab = 'planner' | 'world' | 'calculators';
-export type UtilitySubTab = 'diff' | 'regex' | 'cleaner' | 'finance' | 'qr';
 
 export function escapeHtml(value: string): string {
   return value
