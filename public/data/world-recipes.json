@@ -1,0 +1,516 @@
+[
+  {
+    "id": "world-na-pozole-rojo",
+    "regionId": "north-america",
+    "country": "Mexico",
+    "title": "Weeknight Pozole Rojo",
+    "category": "Entree",
+    "cookingMethod": "Stovetop",
+    "prepMinutes": 35,
+    "servings": 6,
+    "description": "Hearty Mexican hominy and shredded pork stew simmered with mild ancho chili broth and topped with crisp cabbage and radish.",
+    "ingredients": [
+      { "name": "Pork shoulder", "qty": 2, "unit": "lb", "aisle": "Meat" },
+      { "name": "Canned white hominy", "qty": 30, "unit": "oz", "aisle": "Pantry" },
+      { "name": "Chicken broth", "qty": 6, "unit": "cup", "aisle": "Pantry" },
+      { "name": "Yellow onion", "qty": 1, "unit": "whole", "aisle": "Produce" },
+      { "name": "Garlic", "qty": 4, "unit": "clove", "aisle": "Produce" },
+      { "name": "Green cabbage", "qty": 0.5, "unit": "whole", "aisle": "Produce" },
+      { "name": "Lime", "qty": 2, "unit": "whole", "aisle": "Produce" },
+      { "name": "Ancho chili powder", "qty": 2, "unit": "tbsp", "aisle": "Spices" },
+      { "name": "Dried oregano", "qty": 1.5, "unit": "tsp", "aisle": "Spices" }
+    ],
+    "steps": [
+      "Season cubed pork with salt and sear in a Dutch oven until browned on two sides.",
+      "Sauté diced onion and garlic for 3 minutes, then bloom ancho chili powder and oregano for 30 seconds.",
+      "Add chicken broth and drained hominy; simmer covered 45–60 minutes until pork shreds easily.",
+      "Shred pork, return to pot, and serve topped with shredded cabbage and fresh lime wedges."
+    ]
+  },
+  {
+    "id": "world-na-elote-corn",
+    "regionId": "north-america",
+    "country": "Mexico",
+    "title": "Skillet Street Corn (Esquites)",
+    "category": "Side",
+    "cookingMethod": "Stovetop",
+    "prepMinutes": 15,
+    "servings": 4,
+    "description": "Charred sweet corn tossed off the cob with lime, chili, cilantro, and cotija cheese.",
+    "ingredients": [
+      { "name": "Sweet corn kernels", "qty": 4, "unit": "cup", "aisle": "Produce" },
+      { "name": "Unsalted butter", "qty": 2, "unit": "tbsp", "aisle": "Dairy" },
+      { "name": "Cotija or feta cheese", "qty": 0.5, "unit": "cup", "aisle": "Dairy" },
+      { "name": "Mayonnaise", "qty": 3, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Lime", "qty": 1, "unit": "whole", "aisle": "Produce" },
+      { "name": "Cilantro", "qty": 0.5, "unit": "bunch", "aisle": "Produce" },
+      { "name": "Chili powder", "qty": 0.5, "unit": "tsp", "aisle": "Spices" }
+    ],
+    "steps": [
+      "Melt butter in a hot cast-iron skillet and sear corn undisturbed for 4–5 minutes until blistered.",
+      "Transfer to a bowl and fold in mayonnaise, lime juice, chili powder, and chopped cilantro.",
+      "Finish with crumbled cotija cheese and extra chili powder."
+    ]
+  },
+  {
+    "id": "world-na-jambalaya",
+    "regionId": "north-america",
+    "country": "United States (Louisiana)",
+    "title": "One-Pot Creole Jambalaya",
+    "category": "Entree",
+    "cookingMethod": "Stovetop",
+    "prepMinutes": 35,
+    "servings": 6,
+    "description": "Smoky andouille sausage, chicken, and long-grain rice simmered with the Cajun holy trinity.",
+    "ingredients": [
+      { "name": "Andouille sausage", "qty": 1, "unit": "lb", "aisle": "Meat" },
+      { "name": "Boneless chicken thighs", "qty": 1, "unit": "lb", "aisle": "Meat" },
+      { "name": "Bell peppers", "qty": 1, "unit": "whole", "aisle": "Produce" },
+      { "name": "Yellow onion", "qty": 1, "unit": "whole", "aisle": "Produce" },
+      { "name": "Celery stalks", "qty": 2, "unit": "whole", "aisle": "Produce" },
+      { "name": "Long-grain white rice", "qty": 1.5, "unit": "cup", "aisle": "Pantry" },
+      { "name": "Chicken broth", "qty": 3, "unit": "cup", "aisle": "Pantry" },
+      { "name": "Crushed tomatoes", "qty": 14, "unit": "oz", "aisle": "Pantry" },
+      { "name": "Smoked paprika", "qty": 1, "unit": "tsp", "aisle": "Spices" }
+    ],
+    "steps": [
+      "Brown sliced sausage and cubed chicken in a heavy pot; set meat aside.",
+      "Cook diced onion, bell pepper, and celery in the drippings for 6 minutes.",
+      "Stir in rice, tomatoes, broth, and paprika, bring to a boil, return meat, and simmer covered 20 minutes."
+    ]
+  },
+  {
+    "id": "world-sa-lomo-saltado",
+    "regionId": "south-america",
+    "country": "Peru",
+    "title": "Lomo Saltado (Peruvian Beef Stir-Fry)",
+    "category": "Entree",
+    "cookingMethod": "Stovetop",
+    "prepMinutes": 25,
+    "servings": 4,
+    "description": "High-heat seared sirloin strips tossed with red onion, tomatoes, soy-vinegar sauce, and crispy potatoes over rice.",
+    "ingredients": [
+      { "name": "Sirloin steak", "qty": 1.25, "unit": "lb", "aisle": "Meat" },
+      { "name": "Red onion", "qty": 1, "unit": "whole", "aisle": "Produce" },
+      { "name": "Roma tomatoes", "qty": 3, "unit": "whole", "aisle": "Produce" },
+      { "name": "Russet potatoes", "qty": 1, "unit": "lb", "aisle": "Produce" },
+      { "name": "Cilantro", "qty": 0.5, "unit": "bunch", "aisle": "Produce" },
+      { "name": "Soy sauce", "qty": 3, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Red wine vinegar", "qty": 2, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Jasmine rice", "qty": 1.5, "unit": "cup", "aisle": "Pantry" }
+    ],
+    "steps": [
+      "Roast or air-fry potato wedges until crisp and golden.",
+      "Sear seasoned steak strips in a very hot skillet for 2 minutes, then remove.",
+      "Stir-fry sliced red onion and tomato wedges briefly, deglaze with soy sauce and vinegar, and toss with beef, fries, and cilantro."
+    ]
+  },
+  {
+    "id": "world-sa-pao-de-queijo",
+    "regionId": "south-america",
+    "country": "Brazil",
+    "title": "Brazilian Cheese Bread (Pão de Queijo)",
+    "category": "Side",
+    "cookingMethod": "Oven",
+    "prepMinutes": 20,
+    "servings": 6,
+    "description": "Naturally gluten-free chewy cheese puffs made with tapioca flour, milk, and sharp Parmesan.",
+    "ingredients": [
+      { "name": "Tapioca flour", "qty": 2, "unit": "cup", "aisle": "Pantry" },
+      { "name": "Whole milk", "qty": 0.75, "unit": "cup", "aisle": "Dairy" },
+      { "name": "Grated Parmesan", "qty": 1, "unit": "cup", "aisle": "Dairy" },
+      { "name": "Eggs", "qty": 2, "unit": "count", "aisle": "Dairy" },
+      { "name": "Olive oil", "qty": 0.33, "unit": "cup", "aisle": "Pantry" },
+      { "name": "Kosher salt", "qty": 1, "unit": "tsp", "aisle": "Spices" }
+    ],
+    "steps": [
+      "Simmer milk, olive oil, and salt, then pour over tapioca flour and stir until smooth.",
+      "Cool slightly, beat in eggs and cheese until glossy.",
+      "Spoon into greased mini-muffin cups and bake at 400°F (205°C) for 18–20 minutes until puffed."
+    ]
+  },
+  {
+    "id": "world-we-chicken-paprikash",
+    "regionId": "western-europe",
+    "country": "France / Mediterranean",
+    "title": "One-Pan Lemon Garlic Herb Roast Chicken",
+    "category": "Entree",
+    "cookingMethod": "Oven",
+    "prepMinutes": 15,
+    "servings": 4,
+    "description": "Crispy-skinned chicken thighs roasted over shallots, baby potatoes, and white wine herb pan juices.",
+    "ingredients": [
+      { "name": "Bone-in chicken thighs", "qty": 2, "unit": "lb", "aisle": "Meat" },
+      { "name": "Baby Yukon gold potatoes", "qty": 1.25, "unit": "lb", "aisle": "Produce" },
+      { "name": "Shallots", "qty": 3, "unit": "whole", "aisle": "Produce" },
+      { "name": "Lemon", "qty": 1, "unit": "whole", "aisle": "Produce" },
+      { "name": "Olive oil", "qty": 2, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Chicken broth", "qty": 0.5, "unit": "cup", "aisle": "Pantry" },
+      { "name": "Dried thyme", "qty": 1, "unit": "tsp", "aisle": "Spices" },
+      { "name": "Kosher salt", "qty": 1, "unit": "tsp", "aisle": "Spices" }
+    ],
+    "steps": [
+      "Toss halved baby potatoes and shallots with olive oil, salt, and thyme in a roasting skillet.",
+      "Nestle seasoned chicken thighs skin-side up on top and roast at 425°F (220°C) for 35–40 minutes.",
+      "Squeeze lemon over pan and swirl in broth to make a quick pan sauce."
+    ]
+  },
+  {
+    "id": "world-we-pasta-e-ceci",
+    "regionId": "western-europe",
+    "country": "Italy",
+    "title": "Roman Pasta e Ceci (Pasta & Chickpeas)",
+    "category": "Entree",
+    "cookingMethod": "Stovetop",
+    "prepMinutes": 20,
+    "servings": 4,
+    "description": "Comforting pantry pasta cooked directly in a savory rosemary-garlic chickpea broth.",
+    "ingredients": [
+      { "name": "Ditalini or small pasta", "qty": 8, "unit": "oz", "aisle": "Pantry" },
+      { "name": "Chickpeas (canned)", "qty": 30, "unit": "oz", "aisle": "Pantry" },
+      { "name": "Tomato paste", "qty": 2, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Olive oil", "qty": 3, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Garlic", "qty": 3, "unit": "clove", "aisle": "Produce" },
+      { "name": "Grated Parmesan", "qty": 0.5, "unit": "cup", "aisle": "Dairy" },
+      { "name": "Dried rosemary", "qty": 1, "unit": "tsp", "aisle": "Spices" },
+      { "name": "Black pepper", "qty": 0.5, "unit": "tsp", "aisle": "Spices" }
+    ],
+    "steps": [
+      "Warm garlic and rosemary in olive oil, then caramelize tomato paste for 1 minute.",
+      "Add chickpeas and 3 cups water, mashing a third of the chickpeas for creaminess.",
+      "Stir in pasta and simmer 10 minutes until al dente; finish with Parmesan and black pepper."
+    ]
+  },
+  {
+    "id": "world-we-patatas-bravas",
+    "regionId": "western-europe",
+    "country": "Spain",
+    "title": "Oven-Crisped Patatas Bravas",
+    "category": "Side",
+    "cookingMethod": "Oven",
+    "prepMinutes": 15,
+    "servings": 4,
+    "description": "Golden roasted potato cubes paired with a smoky paprika tomato sauce and garlic aioli.",
+    "ingredients": [
+      { "name": "Russet potatoes", "qty": 1.5, "unit": "lb", "aisle": "Produce" },
+      { "name": "Olive oil", "qty": 3, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Crushed tomatoes", "qty": 8, "unit": "oz", "aisle": "Pantry" },
+      { "name": "Mayonnaise", "qty": 0.25, "unit": "cup", "aisle": "Pantry" },
+      { "name": "Garlic", "qty": 2, "unit": "clove", "aisle": "Produce" },
+      { "name": "Smoked paprika", "qty": 1.5, "unit": "tsp", "aisle": "Spices" },
+      { "name": "Kosher salt", "qty": 1, "unit": "tsp", "aisle": "Spices" }
+    ],
+    "steps": [
+      "Toss 1-inch potato cubes with olive oil and salt; roast at 450°F (230°C) for 30 minutes until crisp.",
+      "Simmer crushed tomatoes with smoked paprika and garlic for 8 minutes.",
+      "Drizzle warm tomato sauce and garlicky mayo over the hot potatoes."
+    ]
+  },
+  {
+    "id": "world-ee-paprikash",
+    "regionId": "eastern-europe",
+    "country": "Hungary",
+    "title": "Hungarian Chicken Paprikash",
+    "category": "Entree",
+    "cookingMethod": "Stovetop",
+    "prepMinutes": 25,
+    "servings": 4,
+    "description": "Velvety sweet paprika and sour cream chicken stew served over buttered egg noodles.",
+    "ingredients": [
+      { "name": "Boneless skinless chicken thighs", "qty": 1.5, "unit": "lb", "aisle": "Meat" },
+      { "name": "Yellow onion", "qty": 1, "unit": "whole", "aisle": "Produce" },
+      { "name": "Bell peppers", "qty": 1, "unit": "whole", "aisle": "Produce" },
+      { "name": "Sour cream", "qty": 0.75, "unit": "cup", "aisle": "Dairy" },
+      { "name": "Egg noodles", "qty": 12, "unit": "oz", "aisle": "Pantry" },
+      { "name": "Chicken broth", "qty": 1.5, "unit": "cup", "aisle": "Pantry" },
+      { "name": "Sweet paprika", "qty": 2, "unit": "tbsp", "aisle": "Spices" },
+      { "name": "Kosher salt", "qty": 1, "unit": "tsp", "aisle": "Spices" }
+    ],
+    "steps": [
+      "Brown chicken thighs in a skillet and set aside.",
+      "Soften diced onion and bell pepper, remove from heat, and stir in sweet paprika.",
+      "Add broth and chicken; simmer 20 minutes, then temper in sour cream off heat and serve over noodles."
+    ]
+  },
+  {
+    "id": "world-ee-cucumber-dill-salad",
+    "regionId": "eastern-europe",
+    "country": "Poland",
+    "title": "Polish Creamy Cucumber Salad (Mizeria)",
+    "category": "Side",
+    "cookingMethod": "Stovetop",
+    "prepMinutes": 10,
+    "servings": 4,
+    "description": "Refreshing thinly sliced cucumbers dressed in tangy sour cream, lemon, and fresh dill.",
+    "ingredients": [
+      { "name": "English cucumbers", "qty": 2, "unit": "whole", "aisle": "Produce" },
+      { "name": "Fresh dill", "qty": 1, "unit": "bunch", "aisle": "Produce" },
+      { "name": "Sour cream", "qty": 0.5, "unit": "cup", "aisle": "Dairy" },
+      { "name": "Lemon", "qty": 0.5, "unit": "whole", "aisle": "Produce" },
+      { "name": "Kosher salt", "qty": 0.75, "unit": "tsp", "aisle": "Spices" },
+      { "name": "Black pepper", "qty": 0.25, "unit": "tsp", "aisle": "Spices" }
+    ],
+    "steps": [
+      "Thinly slice cucumbers, toss with salt, let sit 10 minutes, and pat dry.",
+      "Whisk sour cream, lemon juice, chopped dill, and black pepper.",
+      "Fold cucumbers into dressing and chill briefly before serving."
+    ]
+  },
+  {
+    "id": "world-me-shakshuka",
+    "regionId": "middle-east",
+    "country": "North Africa / Levant",
+    "title": "Spiced Tomato Shakshuka",
+    "category": "Entree",
+    "cookingMethod": "Stovetop",
+    "prepMinutes": 20,
+    "servings": 4,
+    "description": "Eggs gently poached in a smoky cumin-and-paprika spiced bell pepper tomato sauce.",
+    "ingredients": [
+      { "name": "Eggs", "qty": 6, "unit": "count", "aisle": "Dairy" },
+      { "name": "Crushed tomatoes", "qty": 28, "unit": "oz", "aisle": "Pantry" },
+      { "name": "Bell peppers", "qty": 1, "unit": "whole", "aisle": "Produce" },
+      { "name": "Yellow onion", "qty": 1, "unit": "whole", "aisle": "Produce" },
+      { "name": "Garlic", "qty": 3, "unit": "clove", "aisle": "Produce" },
+      { "name": "Feta cheese", "qty": 0.5, "unit": "cup", "aisle": "Dairy" },
+      { "name": "Olive oil", "qty": 2, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Ground cumin", "qty": 1.5, "unit": "tsp", "aisle": "Spices" },
+      { "name": "Smoked paprika", "qty": 1, "unit": "tsp", "aisle": "Spices" }
+    ],
+    "steps": [
+      "Sauté diced onion and bell pepper in olive oil until tender, then add garlic, cumin, and paprika.",
+      "Pour in crushed tomatoes and simmer 10 minutes until thickened.",
+      "Make 6 wells, crack in eggs, cover for 5–7 minutes until whites set, and crumble feta on top."
+    ]
+  },
+  {
+    "id": "world-me-mujadara",
+    "regionId": "middle-east",
+    "country": "Lebanon",
+    "title": "Mujadara (Lentils, Rice & Crispy Onions)",
+    "category": "Side",
+    "cookingMethod": "Stovetop",
+    "prepMinutes": 35,
+    "servings": 4,
+    "description": "Fragrant cumin-spiced brown lentils and basmati rice crowned with deeply caramelized onions.",
+    "ingredients": [
+      { "name": "Brown lentils", "qty": 1, "unit": "cup", "aisle": "Pantry" },
+      { "name": "Basmati rice", "qty": 1, "unit": "cup", "aisle": "Pantry" },
+      { "name": "Yellow onion", "qty": 2, "unit": "whole", "aisle": "Produce" },
+      { "name": "Olive oil", "qty": 3, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Ground cumin", "qty": 1.5, "unit": "tsp", "aisle": "Spices" },
+      { "name": "Kosher salt", "qty": 1, "unit": "tsp", "aisle": "Spices" }
+    ],
+    "steps": [
+      "Thinly slice onions and fry slowly in olive oil for 18 minutes until crisp and deeply golden.",
+      "Simmer lentils in 3 cups salted water for 15 minutes, then add rice and cumin.",
+      "Cover and cook 15 minutes more until tender; fold in half the onions and top with the rest."
+    ]
+  },
+  {
+    "id": "world-me-shawarma-chicken",
+    "regionId": "middle-east",
+    "country": "Levant",
+    "title": "Sheet-Pan Chicken Shawarma",
+    "category": "Entree",
+    "cookingMethod": "Oven",
+    "prepMinutes": 20,
+    "servings": 4,
+    "description": "Warmly spiced roasted chicken thighs served with garlicky yogurt sauce and crisp cucumbers.",
+    "ingredients": [
+      { "name": "Boneless skinless chicken thighs", "qty": 1.75, "unit": "lb", "aisle": "Meat" },
+      { "name": "Plain Greek yogurt", "qty": 0.75, "unit": "cup", "aisle": "Dairy" },
+      { "name": "Lemon", "qty": 1, "unit": "whole", "aisle": "Produce" },
+      { "name": "Garlic", "qty": 4, "unit": "clove", "aisle": "Produce" },
+      { "name": "Red onion", "qty": 1, "unit": "whole", "aisle": "Produce" },
+      { "name": "Olive oil", "qty": 2, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Ground cumin", "qty": 1.5, "unit": "tsp", "aisle": "Spices" },
+      { "name": "Smoked paprika", "qty": 1, "unit": "tsp", "aisle": "Spices" },
+      { "name": "Turmeric", "qty": 0.5, "unit": "tsp", "aisle": "Spices" }
+    ],
+    "steps": [
+      "Toss chicken and sliced red onion with olive oil, lemon juice, garlic, cumin, paprika, and turmeric.",
+      "Roast on a sheet pan at 425°F (220°C) for 22–25 minutes until charred at the edges.",
+      "Slice and serve with Greek yogurt whisked with lemon and minced garlic."
+    ]
+  },
+  {
+    "id": "world-af-peanut-stew",
+    "regionId": "sub-saharan-africa",
+    "country": "West Africa",
+    "title": "West African Peanut & Sweet Potato Stew (Maafe)",
+    "category": "Entree",
+    "cookingMethod": "Instant Pot",
+    "prepMinutes": 20,
+    "servings": 6,
+    "description": "Rich, savory tomato-peanut stew with tender sweet potatoes, chickpeas, and greens.",
+    "ingredients": [
+      { "name": "Sweet potatoes", "qty": 1.5, "unit": "lb", "aisle": "Produce" },
+      { "name": "Yellow onion", "qty": 1, "unit": "whole", "aisle": "Produce" },
+      { "name": "Garlic", "qty": 4, "unit": "clove", "aisle": "Produce" },
+      { "name": "Fresh ginger", "qty": 1, "unit": "tbsp", "aisle": "Produce" },
+      { "name": "Kale", "qty": 1, "unit": "bunch", "aisle": "Produce" },
+      { "name": "Creamy peanut butter", "qty": 0.5, "unit": "cup", "aisle": "Pantry" },
+      { "name": "Crushed tomatoes", "qty": 14, "unit": "oz", "aisle": "Pantry" },
+      { "name": "Chicken or vegetable broth", "qty": 3, "unit": "cup", "aisle": "Pantry" },
+      { "name": "Ground cumin", "qty": 1, "unit": "tsp", "aisle": "Spices" }
+    ],
+    "steps": [
+      "Sauté onion, garlic, ginger, and cumin in the Instant Pot for 4 minutes.",
+      "Whisk in peanut butter, crushed tomatoes, broth, and cubed sweet potatoes; pressure cook High 6 minutes.",
+      "Quick release and stir in chopped kale until wilted."
+    ]
+  },
+  {
+    "id": "world-af-jollof-rice",
+    "regionId": "sub-saharan-africa",
+    "country": "Nigeria / Ghana",
+    "title": "Smoky Party Jollof Rice",
+    "category": "Side",
+    "cookingMethod": "Oven",
+    "prepMinutes": 25,
+    "servings": 6,
+    "description": "Vibrant tomato-pepper baked rice infused with thyme, ginger, and bay leaf.",
+    "ingredients": [
+      { "name": "Parboiled or long-grain rice", "qty": 2, "unit": "cup", "aisle": "Pantry" },
+      { "name": "Roma tomatoes", "qty": 4, "unit": "whole", "aisle": "Produce" },
+      { "name": "Bell peppers", "qty": 2, "unit": "whole", "aisle": "Produce" },
+      { "name": "Red onion", "qty": 1, "unit": "whole", "aisle": "Produce" },
+      { "name": "Tomato paste", "qty": 2, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Chicken broth", "qty": 2.5, "unit": "cup", "aisle": "Pantry" },
+      { "name": "Dried thyme", "qty": 1, "unit": "tsp", "aisle": "Spices" },
+      { "name": "Curry powder", "qty": 1, "unit": "tsp", "aisle": "Spices" }
+    ],
+    "steps": [
+      "Blend tomatoes, bell peppers, and half the onion until smooth.",
+      "Fry remaining sliced onion and tomato paste in oil, pour in blended puree, and reduce 10 minutes.",
+      "Stir in rinsed rice, broth, thyme, and curry powder; cover tightly with foil and bake at 350°F (175°C) for 35 minutes."
+    ]
+  },
+  {
+    "id": "world-sas-chana-masala",
+    "regionId": "south-asia",
+    "country": "India",
+    "title": "Weeknight Chana Masala",
+    "category": "Entree",
+    "cookingMethod": "Stovetop",
+    "prepMinutes": 20,
+    "servings": 4,
+    "description": "Bright, aromatic spiced chickpeas simmered in a ginger-tomato masala with basmati rice.",
+    "ingredients": [
+      { "name": "Chickpeas (canned)", "qty": 30, "unit": "oz", "aisle": "Pantry" },
+      { "name": "Crushed tomatoes", "qty": 14, "unit": "oz", "aisle": "Pantry" },
+      { "name": "Basmati rice", "qty": 1.5, "unit": "cup", "aisle": "Pantry" },
+      { "name": "Yellow onion", "qty": 1, "unit": "whole", "aisle": "Produce" },
+      { "name": "Garlic", "qty": 4, "unit": "clove", "aisle": "Produce" },
+      { "name": "Fresh ginger", "qty": 1, "unit": "tbsp", "aisle": "Produce" },
+      { "name": "Cilantro", "qty": 0.5, "unit": "bunch", "aisle": "Produce" },
+      { "name": "Garam masala", "qty": 1.5, "unit": "tsp", "aisle": "Spices" },
+      { "name": "Ground cumin", "qty": 1, "unit": "tsp", "aisle": "Spices" }
+    ],
+    "steps": [
+      "Cook diced onion until golden brown, then add garlic, ginger, cumin, and garam masala.",
+      "Stir in crushed tomatoes and drained chickpeas; simmer 15 minutes until thick.",
+      "Garnish with fresh cilantro and serve alongside steamed basmati rice."
+    ]
+  },
+  {
+    "id": "world-sas-cucumber-raita",
+    "regionId": "south-asia",
+    "country": "India / Pakistan",
+    "title": "Cooling Cucumber Mint Raita",
+    "category": "Side",
+    "cookingMethod": "Stovetop",
+    "prepMinutes": 10,
+    "servings": 4,
+    "description": "Creamy yogurt condiment with grated cucumber, toasted cumin, and fresh cilantro.",
+    "ingredients": [
+      { "name": "Plain Greek yogurt", "qty": 1.5, "unit": "cup", "aisle": "Dairy" },
+      { "name": "English cucumbers", "qty": 1, "unit": "whole", "aisle": "Produce" },
+      { "name": "Cilantro", "qty": 0.25, "unit": "bunch", "aisle": "Produce" },
+      { "name": "Ground cumin", "qty": 0.5, "unit": "tsp", "aisle": "Spices" },
+      { "name": "Kosher salt", "qty": 0.5, "unit": "tsp", "aisle": "Spices" }
+    ],
+    "steps": [
+      "Grate cucumber and squeeze out excess moisture in a clean towel.",
+      "Whisk yogurt with cumin and salt until smooth.",
+      "Fold in cucumber and finely chopped cilantro."
+    ]
+  },
+  {
+    "id": "world-eas-pad-krapow",
+    "regionId": "east-southeast-asia",
+    "country": "Thailand",
+    "title": "Thai Basil Pork Stir-Fry (Pad Krapow)",
+    "category": "Entree",
+    "cookingMethod": "Stovetop",
+    "prepMinutes": 15,
+    "servings": 4,
+    "description": "Savory-sweet minced pork stir-fried with garlic, chilies, and fresh basil over jasmine rice.",
+    "ingredients": [
+      { "name": "Ground pork", "qty": 1, "unit": "lb", "aisle": "Meat" },
+      { "name": "Garlic", "qty": 5, "unit": "clove", "aisle": "Produce" },
+      { "name": "Fresh basil", "qty": 1, "unit": "bunch", "aisle": "Produce" },
+      { "name": "Eggs", "qty": 4, "unit": "count", "aisle": "Dairy" },
+      { "name": "Soy sauce", "qty": 2, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Fish sauce", "qty": 1, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Brown sugar", "qty": 1, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Jasmine rice", "qty": 2, "unit": "cup", "aisle": "Pantry" }
+    ],
+    "steps": [
+      "Sear minced pork in a hot wok with garlic until browned.",
+      "Splash in soy sauce, fish sauce, and brown sugar; toss 1 minute until glazed.",
+      "Cut heat, fold in fresh basil leaves until wilted, and serve over jasmine rice with crispy fried eggs."
+    ]
+  },
+  {
+    "id": "world-eas-teriyaki-chicken",
+    "regionId": "east-southeast-asia",
+    "country": "Japan",
+    "title": "Skillet Chicken Teriyaki",
+    "category": "Entree",
+    "cookingMethod": "Stovetop",
+    "prepMinutes": 20,
+    "servings": 4,
+    "description": "Juicy pan-seared chicken thighs glazed in homemade soy, mirin, ginger, and honey reduction.",
+    "ingredients": [
+      { "name": "Boneless skinless chicken thighs", "qty": 1.5, "unit": "lb", "aisle": "Meat" },
+      { "name": "Soy sauce", "qty": 0.25, "unit": "cup", "aisle": "Pantry" },
+      { "name": "Honey", "qty": 2, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Rice vinegar", "qty": 2, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Fresh ginger", "qty": 1, "unit": "tbsp", "aisle": "Produce" },
+      { "name": "Garlic", "qty": 2, "unit": "clove", "aisle": "Produce" },
+      { "name": "Broccoli crowns", "qty": 0.75, "unit": "lb", "aisle": "Produce" },
+      { "name": "Jasmine rice", "qty": 1.5, "unit": "cup", "aisle": "Pantry" }
+    ],
+    "steps": [
+      "Sear chicken thighs in an oiled skillet 5 minutes per side until cooked through.",
+      "Pour in whisked soy sauce, honey, vinegar, ginger, and garlic; simmer 2 minutes until glossy.",
+      "Slice chicken and serve with steamed broccoli and rice."
+    ]
+  },
+  {
+    "id": "world-eas-smashed-cucumber",
+    "regionId": "east-southeast-asia",
+    "country": "China",
+    "title": "Garlic Sesame Smashed Cucumber Salad",
+    "category": "Side",
+    "cookingMethod": "Stovetop",
+    "prepMinutes": 10,
+    "servings": 4,
+    "description": "Crisp chilled cucumbers tossed in a punchy black vinegar, soy, garlic, and toasted sesame dressing.",
+    "ingredients": [
+      { "name": "English cucumbers", "qty": 2, "unit": "whole", "aisle": "Produce" },
+      { "name": "Garlic", "qty": 3, "unit": "clove", "aisle": "Produce" },
+      { "name": "Soy sauce", "qty": 1.5, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Rice vinegar", "qty": 1.5, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Sesame oil", "qty": 1, "unit": "tbsp", "aisle": "Pantry" },
+      { "name": "Kosher salt", "qty": 0.5, "unit": "tsp", "aisle": "Spices" }
+    ],
+    "steps": [
+      "Whack cucumbers gently with the flat of a knife, cut into bite-size chunks, salt, and drain 10 minutes.",
+      "Whisk minced garlic, soy sauce, rice vinegar, and sesame oil.",
+      "Toss drained cucumbers in dressing and serve cold."
+    ]
+  }
+]

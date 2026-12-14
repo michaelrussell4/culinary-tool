@@ -1,0 +1,8 @@
+{
+  "name": "Hearth & Bench — Kitchen Planner & Local Utilities",
+  "short_name": "Hearth & Bench",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#b45309"
+}
